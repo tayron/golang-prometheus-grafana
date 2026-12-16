@@ -1,14 +1,16 @@
-# Monitorando sua aplicanção em Golang com Prometheus e Grafana
+# Monitorando sua aplicação em Golang com Prometheus e Grafana
 
 ![Imagem do Grafana](print.png)
 
 [Artigo](https://medium.com/@alcbotta/monitoring-you-golang-server-with-prometheus-and-grafana-97e64bb1d0e9)
 
-Aplicação simples onde é usado Proetheus para coletar inforações da aplicação e usar o Grafana para visualizar as inforações coletadas,
-neste exemplo há um container server simulando requisições para o endpoint de consulta e criação de usuário, para que as metrilas desses serviços sejam armazenados no **Prometeus** e exibidos no **Grafana**.
+Aplicação simples onde é usado Prometheus para coletar informações da aplicação e usar o Grafana para visualizar as informações coletadas,
+neste exemplo há um container server simulando requisições para o endpoint de consulta e criação de usuário, para que as métricas desses serviços sejam armazenadas no **Prometheus** e exibidos no **Grafana**.
 
-## Como rodas a apliação
-```sh ./run.sh ```
+## Como rodar a aplicação
+```sh
+./run.sh
+```
 
 Remove todos os containers e sobre eles denovo com base no arquivo **docker-compose.yml** e exibe os logs do container **server**
 
